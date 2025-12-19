@@ -1,0 +1,53 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+Thumbs.db
+
+# Dart and Flutter
+.dart_tool/
+build/
+.packages
+.pub/
+pubspec.lock
+
+# Mason
+.mason/
+
+# Generated Bundle (Optional: Keep this commented out if you want to commit the generated bundle)
+# cli_tool/lib/flutter_clean_arch_bundle.dart
+
+# Compiled Executables (The binary you build)
+*.exe
+*.jit
+*.aot
+*.app
+*.dill
+*.so
+*.dylib
+cli_tool/gradeflow.exe
+cli_tool/flutter_expert.exe
+
+# IDE Configs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Test/Generated Output Folders
+# Ignore folders often created during testing the generator
+my_awesome_app/
+test_app/
+example/
+grade_flow/
+temp/
+
+# Node/Web (If applicable)
+node_modules/

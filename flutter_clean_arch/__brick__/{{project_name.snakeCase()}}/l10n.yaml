@@ -1,0 +1,5 @@
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+# This forces the file to be generated inside lib/l10n/ instead of .dart_tool
+synthetic-package: false

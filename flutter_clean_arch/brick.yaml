@@ -1,0 +1,30 @@
+name: flutter_clean_arch
+description: A production-ready Flutter Clean Architecture boilerplate.
+version: 0.1.0+1
+environment:
+  mason: ">=0.1.0 <0.2.0"
+
+vars:
+  project_name:
+    type: string
+    description: What is the project name? (e.g. grade_flow)
+    default: my_awesome_app
+    prompt: What is the project name?
+
+  org_name:
+    type: string
+    description: The organization domain (e.g. com.example)
+    default: com.example
+    prompt: What is the organization domain?
+
+  description:
+    type: string
+    description: A short description of the project
+    default: A new Flutter project.
+    prompt: Project description?
+
+  use_drift:
+    type: boolean
+    description: Include Drift (SQLite) for local database?
+    default: true
+    prompt: Do you want to include Drift (SQLite)?

@@ -1,0 +1,13 @@
+{
+  "@@locale": "en",
+  "appTitle": "App title",
+  "helloWorld": "Hello World",
+  "dashboardWelcome": "Welcome, {userName}!",
+  "@dashboardWelcome": {
+    "placeholders": {
+      "userName": {
+        "type": "String"
+      }
+    }
+  }
+}

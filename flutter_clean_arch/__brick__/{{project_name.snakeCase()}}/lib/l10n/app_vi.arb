@@ -1,0 +1,6 @@
+{
+  "@@locale": "vi",
+  "appTitle": "Tên App",
+  "helloWorld": "Xin Chào",
+  "dashboardWelcome": "Xin chào, {userName}!"
+}
